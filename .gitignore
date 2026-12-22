@@ -1,0 +1,61 @@
+# ============================================================
+# REPOSITÓRIO PÚBLICO — o que nunca sobe para o GitHub
+# Para publicar de propósito um arquivo SINTÉTICO que caia
+# numa regra abaixo:  git add -f caminho/do/arquivo
+# ============================================================
+
+# Notas privadas do mentor (contexto pessoal e profissional)
+.privado/
+
+# Capturas de rede: têm IP, MAC, nome da máquina e domínios visitados
+*.pcap
+*.pcapng
+*.pcap.gz
+*.cap
+
+# Evidências brutas (saídas de ipconfig, prints sem tarja, logs reais).
+# Prints já anonimizados vão em SemanaNN/Relatorios/.
+**/Evidencias/
+
+# Logs exportados do Windows
+*.evtx
+*.etl
+
+# Forense: imagens de disco e memória (Semana 19)
+*.raw
+*.mem
+*.vmem
+*.dmp
+*.E01
+*.dd
+*.img
+
+# Segredos e credenciais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+credentials*
+secrets*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Bancos e dumps locais
+*.sqlite
+*.db
+*.dump
+*.backup
+
+# Sistema e editor
+Thumbs.db
+desktop.ini
+.vscode/
+.claude/settings.local.json
